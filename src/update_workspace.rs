@@ -73,7 +73,7 @@ impl UpdateWorkspace {
         {
             self.own_tab_is_active = own_tab.active;
             if !own_tab.active {
-                // this is so that when we our tab loses focus, we'll rebind the key once it gains
+                // this is so that when our tab loses focus, we'll rebind the key once it gains
                 // it
                 self.bound_key = false;
             }
